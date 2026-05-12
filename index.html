@@ -3,39 +3,39 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Grid-layout Practice</title>
+    <title>flex-grid-playground</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   </head>
   <body>
     <div class="wrapper bg-[black] h-screen w-screen flex flex-col">
-      <header class="flex flex-[1] p-[10px] items-center">
-        <div class="logo border-[3px] border-[blue] h-[36px] flex flex-[1]">
+      <header class="header flex flex-[1] p-[10px] items-center">
+        <div class="header__logo border-[3px] border-[blue] h-[36px] flex flex-[1]">
           <div
             class="border-[3px] border-black h-[30px] p-[1px] w-[30px] bg-[gray] flex-[1]"
           ></div>
         </div>
         <div
-          class="search-box bg-[gray] h-[36px] w-[80px] ml-[12px] mr-[21rem] flex-[3] flex"
+          class="header__search bg-[gray] h-[36px] w-[80px] ml-[12px] mr-[21rem] flex-[3] flex"
         ></div>
         <div
-          class="nav-menu flex border-[3px] border-[red] h-[42px] w-[500px] flex-[8]"
+          class="header__nav flex border-[3px] border-[red] h-[42px] w-[500px] flex-[8]"
         >
           <div
-            class="nav-menu__item border-[3px] border-[blue] w-[30px] h-[35px] flex-[1] flex"
+            class="header__nav-item border-[3px] border-[blue] w-[30px] h-[35px] flex-[1] flex"
           >
             <div
               class="border-[3px] border-black bg-[gray] h-[30px] flex-[1]"
             ></div>
           </div>
           <div
-            class="nav-menu__item border-[3px] border-[blue] w-[300px] h-[35px] flex-[6] flex"
+            class="header__nav-item border-[3px] border-[blue] w-[300px] h-[35px] flex-[6] flex"
           >
             <div
               class="border-[3px] border-black bg-[gray] h-[30px] flex-[1]"
             ></div>
           </div>
           <div
-            class="nav-menu__item border-[3px] border-[blue] w-[30px] h-[35px] flex-[1] flex"
+            class="header__nav-item border-[3px] border-[blue] w-[30px] h-[35px] flex-[1] flex"
           >
             <div
               class="border-[3px] border-black bg-[gray] h-[30px] flex-[1]"
@@ -43,64 +43,64 @@
           </div>
         </div>
         <div
-          class="box border-[3px] border-[blue] h-[36px] mr-[3px] ml-[4px] flex-[1] flex"
+          class="header__action border-[3px] border-[blue] h-[36px] mr-[3px] ml-[4px] flex-[1] flex"
         >
           <div
             class="border-[3px] border-black h-[30px] p-[1px] w-[30px] bg-[gray] flex-[1]"
           ></div>
         </div>
-        <div class="box border-[3px] border-[blue] h-[36px] flex-[1] flex">
+        <div class="header__action border-[3px] border-[blue] h-[36px] flex-[1] flex">
           <div
             class="border-[3px] border-black h-[30px] p-[1px] w-[30px] bg-[gray] flex-[1]"
           ></div>
         </div>
         <div
-          class="box ml-[14rem] mr-[3px] border-[3px] border-[blue] h-[36px] flex-[1] flex"
+          class="header__action ml-[14rem] mr-[3px] border-[3px] border-[blue] h-[36px] flex-[1] flex"
         >
           <div
             class="border-[3px] border-black h-[30px] p-[1px] w-[30px] bg-[gray] flex-[1]"
           ></div>
         </div>
-        <div class="box border-[3px] border-[blue] h-[36px] flex-[1] flex">
+        <div class="header__action border-[3px] border-[blue] h-[36px] flex-[1] flex">
           <div
             class="border-[3px] border-black h-[30px] p-[1px] w-[30px] bg-[gray] flex-[1]"
           ></div>
         </div>
       </header>
-      <div class="flex-[9] flex">
+      <div class=" layout flex-[9] flex">
         <div class="wrapper flex flex-col flex-[5]">
-          <main class="h-full flex-[5] border-[3px] border-[blue]">
+          <main class="viewer h-full flex-[5] border-[3px] border-[blue]">
             <div
-              class="border-[3px] border-black bg-[gray] w-full h-full"
+              class="viewer__screen border-[3px] border-black bg-[gray] w-full h-full"
             ></div>
           </main>
-          <footer class="footer my-[2px] border-[3px] border-[blue] flex-[.3]">
+          <footer class="viewer__footer my-[2px] border-[3px] border-[blue] flex-[.3]">
             <div
               class="border-[3px] border-black w-full h-full flex items-center"
             >
               <div
-                class="footer__item flex-[1] bg-[gray] h-[80%] w-[65px] mx-[5px]"
+                class="viewer__footer__item flex-[1] bg-[gray] h-[80%] w-[65px] mx-[5px]"
               ></div>
               <div
-                class="footer__item flex-[1] bg-[gray] h-[80%] w-[65px] mx-[5px]"
+                class="viewer__footer__item flex-[1] bg-[gray] h-[80%] w-[65px] mx-[5px]"
               ></div>
               <div
-                class="footer__item flex-[1] bg-[gray] h-[80%] w-[65px] mx-[5px]"
+                class="viewer__footer__item flex-[1] bg-[gray] h-[80%] w-[65px] mx-[5px]"
               ></div>
               <div
-                class="footer__item flex-[1] bg-[gray] h-[80%] w-[65px] mx-[5px]"
+                class="viewer__footer__item flex-[1] bg-[gray] h-[80%] w-[65px] mx-[5px]"
               ></div>
               <div
-                class="footer__item flex-[1] bg-[gray] h-[80%] w-[65px] mx-[5px]"
+                class="viewer__footer__item flex-[1] bg-[gray] h-[80%] w-[65px] mx-[5px]"
               ></div>
               <div
-                class="footer__item flex-[1] bg-[gray] h-[80%] w-[65px] mx-[5px]"
+                class="viewer__footer__item flex-[1] bg-[gray] h-[80%] w-[65px] mx-[5px]"
               ></div>
               <div
-                class="footer__item flex-[1] bg-[gray] h-[80%] w-[65px] mx-[5px] ml-[25rem]"
+                class="viewer__footer__item flex-[1] bg-[gray] h-[80%] w-[65px] mx-[5px] ml-[25rem]"
               ></div>
               <div
-                class="footer__item flex-[1] bg-[gray] h-[80%] w-[65px] mx-[5px]"
+                class="viewer__footer__item flex-[1] bg-[gray] h-[80%] w-[65px] mx-[5px]"
               ></div>
             </div>
           </footer>
